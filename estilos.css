@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff8f0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    max-width: 950px;
+    margin: 20px auto;
+    border: 5px solid #8b5a2b;
+    border-radius: 25px;
+    min-height: 95vh;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2em;
+    color: #5c3a21;
+    margin-bottom: 25px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 1.8em;
+    color: #6f4428;
+    margin-bottom: 30px;
+}
+
+h3 {
+    color: #5c3a21;
+    margin: 15px 0 8px;
+}
+
+p {
+    color: #5c4033;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+ul {
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+
+li {
+    color: #5c4033;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+img {
+    display: block;
+    margin: 0 auto 10px;
+    border-radius: 10px;
+}
+
+.navegacion {
+    text-align: center;
+    margin-bottom: 40px;
+    background: #e8d4b9;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.navegacion a {
+    display: inline-block;
+    background: transparent;
+    color: #5c3a21;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 10px;
+    margin: 0 3px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.navegacion a:hover, .navegacion a.activo {
+    background: #ffffff;
+}
+
+.boton-centro {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.boton-centro a {
+    display: inline-block;
+    background: #d4b996;
+    color: #5c3a21;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.boton-centro a:hover {
+    background: #c9a87c;
+}
+
+.tabla-menu {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 15px;
+    margin: 25px 0;
+}
+
+.tabla-menu td {
+    background: #ffffff;
+    border: 3px solid #b8956e;
+    border-radius: 15px;
+    padding: 15px 10px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.tabla-menu h3 {
+    color: #5c3a21;
+    margin: 0 0 8px;
+    font-size: 1em;
+}
+
+.precio {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #8b4513;
+    margin: 5px 0 10px;
+}
+
+.cantidad {
+    width: 60px;
+    padding: 5px;
+    border: 2px solid #b8956e;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 16px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 30px;
+    background: #d4b996;
+    color: #5c3a21;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c9a87c;
+}
+
+#ticket {
+    background: #ffffff;
+    border: 3px solid #b8956e;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 30px;
+    display: none;
+}
+
+#ticket h3 {
+    text-align: center;
+    color: #8b4513;
+    margin-top: 0;
+}
+
+#total-ticket {
+    font-size: 1.3em;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 15px;
+}
+
+a.boton-siguiente {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #d4b996;
+    color: #5c3a21;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a.boton-siguiente:hover {
+    background: #c9a87c;
+}
